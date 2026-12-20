@@ -1,0 +1,9 @@
+indikator,konsep_kandidat,keterangan
+Total aset,Assets,Jumlah aset (idx-cor:Assets)
+Total liabilitas,Liabilities,Jumlah liabilitas
+Total ekuitas,Equity|EquityAttributableToEquityOwnersOfParentEntity,Jumlah ekuitas
+Laba bersih,ProfitLoss|ProfitLossAttributableToParentEntity,Laba (rugi) tahun/periode berjalan (YTD)
+Pendapatan,Revenue|RevenueFromInsurancePremiums|InterestIncome|RevenueFromFinancing,Pendapatan utama (berbeda per industri)
+Kredit / Piutang pembiayaan,Loans|LoansThirdParties|ConsumerFinancingReceivables|FinanceLeaseReceivables,Kredit bank atau piutang pembiayaan
+Dana pihak ketiga,Deposits|CurrentAccounts|DepositsFromCustomers,Simpanan nasabah (bank)
+Kas,CashAndCashEquivalents|Cash,Kas dan setara kas

@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+.DS_Store
+# PDF laporan besar; hapus baris ini bila ingin ikut disimpan
+data/raw/**/*.pdf
