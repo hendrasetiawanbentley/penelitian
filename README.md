@@ -25,7 +25,18 @@ data/processed/          hasil olahan (lihat di bawah)
 
 Untuk penelitian, **gunakan XBRL sebagai sumber utama**; Excel sebagai pembanding.
 
-## 1. Pasang (sekali saja)
+## Cara tercepat: Spyder (Anaconda)
+
+1. Unduh repo ini: tombol hijau **Code → Download ZIP** di GitHub lalu ekstrak, atau `git clone`.
+2. Buka `jalankan_spyder.py` di Spyder.
+3. Ubah bagian **PENGATURAN** (tahun, periode, kelompok, emiten) bila perlu.
+4. Tekan **F5**.
+
+Skrip memasang paket yang kurang, mengunduh dari IDX, mengolah data, menyimpan `data/processed/panel.xlsx`,
+dan membuka dashboard di browser. DataFrame `inventaris`, `ringkasan`, `fakta_xbrl`, `fakta_excel`, dan
+`panel` langsung muncul di Variable Explorer. Untuk mengolah ulang tanpa mengunduh, set `UNDUH = False`.
+
+## 1. Pasang (sekali saja, jika memakai terminal)
 
 ```bash
 git clone https://github.com/hendrasetiawanbentley/penelitian
